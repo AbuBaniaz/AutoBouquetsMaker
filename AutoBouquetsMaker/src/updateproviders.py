@@ -9,9 +9,8 @@ from . import log
 import os
 import sys
 import socket
-import six
 
-from six.moves.urllib.request import Request, urlopen
+from .compat import six, Request, urlopen
 
 from xml.dom.minidom import parseString
 

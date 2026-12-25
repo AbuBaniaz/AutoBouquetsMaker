@@ -6,9 +6,9 @@
 
 import sys
 import threading
-from six import StringIO
+from .compat import six
 
-logfile = StringIO()
+logfile = six.StringIO()
 # Need to make our operations thread-safe.
 mutex = threading.Lock()
 

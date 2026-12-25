@@ -18,7 +18,7 @@ from enigma import eTimer
 from .skin_templates import skin_setup
 from .scanner.manager import Manager
 from .scanner.providerconfig import ProviderConfig
-import six
+from .compat import six
 if six.PY3:
 	import unicodedata
 

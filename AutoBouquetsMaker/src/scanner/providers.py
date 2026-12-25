@@ -3,7 +3,7 @@ from __future__ import print_function
 from .. import log
 import os
 import xml.dom.minidom
-import six
+from ..compat import six
 from time import mktime
 from datetime import datetime
 try:

@@ -13,7 +13,7 @@ from .dvbscanner import DvbScanner
 import os
 import codecs
 import re
-import six
+from ..compat import six
 
 from enigma import eDVBFrontendParametersSatellite
 

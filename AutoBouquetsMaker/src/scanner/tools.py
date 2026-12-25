@@ -9,8 +9,7 @@ from Components.config import config
 from Tools.Directories import resolveFilename, SCOPE_CONFIG
 from .dvbscanner import DvbScanner
 from .providers import Providers
-import six
-from six.moves.urllib.parse import quote
+from ..compat import six, quote
 
 
 class Tools():

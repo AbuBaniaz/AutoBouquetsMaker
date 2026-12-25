@@ -29,7 +29,10 @@ try:
 	is_assigned
 except:
 	is_assigned = True
-	import six
+	try:
+		import six
+	except ImportError:
+		from Plugins.SystemPlugins.AutoBouquetsMaker.compat import six
 	
 	# Where HD is available remove SD channels
 	duplicates = []
